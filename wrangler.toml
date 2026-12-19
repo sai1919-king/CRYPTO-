@@ -1,0 +1,12 @@
+name = "cryptoscope-ai-monitor"
+main = "cloudflare-worker.js"
+compatibility_date = "2026-12-19"
+[triggers]
+crons = ["*/30 * * * *"]
+[vars]
+WATCHLIST = "bitcoin,ethereum,solana"
+# Create a KV namespace and replace this placeholder ID.
+[[kv_namespaces]]
+binding = "CRYPTO_REPORTS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+# Configure Workers AI binding named AI in Cloudflare dashboard.
